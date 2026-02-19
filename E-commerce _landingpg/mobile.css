@@ -1,0 +1,42 @@
+@media only screen and (max-width: 768px) {
+
+    #hero {
+        height: auto; 
+        min-height: 100vh; 
+        padding: 50px 0;   
+    }
+
+    .glass-container {
+        width: 90%; 
+        max-width: 100%;
+        padding: 25px; 
+    }
+
+    .glass-container h1 {
+        font-size: 28px; 
+    }
+
+    .glass-container p {
+        font-size: 16px; 
+    }
+
+    #navbar ul {
+        flex-direction: column; 
+        gap: 15px; 
+    }
+
+    .service-container {
+        flex-direction: column; 
+        align-items: center;
+    }
+
+    .service-box {
+        width: 100%; 
+        margin-bottom: 30px; 
+    }
+
+    .product-grid {
+        gap: 15px;
+        padding: 0 10px;
+    }
+}
